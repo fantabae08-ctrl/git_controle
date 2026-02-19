@@ -16,6 +16,8 @@ main(){
     printf("%d * %d=%d\n",a,b,produit);
      quotient_entier= a / b;
     printf("%d / %d=%d\n",a,b,quotient_entier);
+    printf("%d / %d=%f\n",a,b,quotient_reel);
+    reste_division= a % b;
 
 return 0;
 }
